@@ -1,0 +1,8 @@
+{
+    "label" : "Sync Content and Media",
+    "link": {
+        "type": "generated-index",
+        "title": "uSync.Publisher",
+        "description": "content sync media."
+    }
+}
