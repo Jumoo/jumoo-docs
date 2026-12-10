@@ -1,0 +1,20 @@
+{
+  "_comment": "Support dates for Umbraco / uSync / Translation Manager. Dates are YYYY-MM-DD. The Support Lifecycles page sorts each version into Active, Upcoming or End-of-Life from these dates, and grays out dates that have passed.",
+  "versions": [
+    { "version": 7,  "type": "N/A", "release": "2013-11-21", "endOfSupport": "2021-07-31", "endOfLife": "2023-09-30" },
+    { "version": 8,  "type": "N/A", "release": "2019-09-16", "endOfSupport": "2024-02-24", "endOfLife": "2025-02-24" },
+    { "version": 9,  "type": "STS", "release": "2021-09-29", "endOfSupport": "2022-09-16", "endOfLife": "2022-12-16" },
+    { "version": 10, "type": "LTS", "release": "2022-06-16", "endOfSupport": "2024-06-16", "endOfLife": "2025-06-16" },
+    { "version": 11, "type": "STS", "release": "2022-12-12", "endOfSupport": "2023-09-01", "endOfLife": "2023-12-01" },
+    { "version": 12, "type": "STS", "release": "2023-06-29", "endOfSupport": "2024-03-29", "endOfLife": "2024-06-29" },
+    { "version": 13, "type": "LTS", "release": "2023-12-14", "endOfSupport": "2025-12-14", "endOfLife": "2026-12-14" },
+    { "version": 14, "type": "STS", "release": "2024-05-30", "endOfSupport": "2025-03-02", "endOfLife": "2025-05-30" },
+    { "version": 15, "type": "STS", "release": "2024-11-14", "endOfSupport": "2025-06-12", "endOfLife": "2025-11-14" },
+    { "version": 16, "type": "STS", "release": "2025-06-12", "endOfSupport": "2025-11-27", "endOfLife": "2026-06-12" },
+    { "version": 17, "type": "LTS", "release": "2025-11-27", "endOfSupport": "2027-11-27", "endOfLife": "2028-11-27" },
+    { "version": 18, "type": "STS", "release": "2026-06-25", "endOfSupport": "2026-12-10", "endOfLife": "2027-06-25" },
+    { "version": 19, "type": "STS", "release": "2026-12-10", "endOfSupport": "2027-06-24", "endOfLife": "2027-12-10" },
+    { "version": 20, "type": "STS", "release": "2027-06-24", "endOfSupport": "2027-12-09", "endOfLife": "2028-06-24" },
+    { "version": 21, "type": "LTS", "release": "2027-12-09", "endOfSupport": "2029-12-09", "endOfLife": "2030-12-09" }
+  ]
+}
